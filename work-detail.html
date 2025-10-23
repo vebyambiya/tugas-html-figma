@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work Detail</title>
+  <link rel="stylesheet" href="asset/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Work Detail</div>
+    <nav class="nav-links" id="navMenu">
+      <a href="blog.html">Blog</a>
+      <a href="work-detail.html" class="active">Works</a>
+      <a href="#">Contact</a>
+      <li><a href="index.html">Home</a></li>
+    </nav>
+    <div class="menu-toggle" id="menuBtn">☰</div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Understand what are the Components of Design</h1>
+    <div class="meta">
+      <span class="year">2025</span>
+      <span class="category">Components design</span>
+    </div>
+    <p class="desc">
+      Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. 
+      Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.
+    </p>
+
+    <img class="img-full" src="asset/image/konten4.png" alt="Components" />
+
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <p class="desc">
+      Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.
+      Exercitation veniam consequat sunt nostrud amet.
+    </p>
+
+    <img class="img-full" src="asset/image/konten2.jpg" alt="Car Illustration" />
+
+    <img class="img-full" src="asset/image/konten3.png" alt="Payment UI" />
+  </main>
+
+  <footer class="footer">
+    <div class="social">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" alt="LinkedIn" /></a>
+    </div>
+    <p>Copyright ©2020 All rights reserved</p>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navMenu = document.getElementById('navMenu');
+    menuBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

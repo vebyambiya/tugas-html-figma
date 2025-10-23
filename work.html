@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work</title>
+  <link rel="stylesheet" href="asset/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Work</div>
+    <nav class="nav-links" id="navMenu">
+      <a href="blog.html">Blog</a>
+      <a href="work.html" class="active">Works</a>
+      <a href="#">Contact</a>
+      <li><a href="index.html">Home</a></li>
+    </nav>
+    <div class="menu-toggle" id="menuBtn">☰</div>
+  </header>
+  <main class="container">
+    <h1 class="page-title">Work</h1>
+
+    <section class="work-list">
+      <article class="work-item">
+        <img src="asset/image/konten1.webp" alt="Dashboard" />
+        <div class="work-content">
+          <h2>Making a Design of system from scracth</h2>
+          <div class="meta">
+            <span class="year">2025</span>
+            <span class="category">Scratch</span>
+          </div>
+          <p class="desc">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. 
+            Exercitation veniam consequat sunt nostrud amet.
+          </p>
+          <hr />
+        </div>
+      </article>
+
+      <article class="work-item">
+        <img src="asset/image/konten2.jpg" alt="Portraits" />
+        <div class="work-content">
+          <h2>Design in Last 2024</h2>
+          <div class="meta">
+            <span class="year">2024</span>
+            <span class="category">Illustration</span>
+          </div>
+          <p class="desc">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. 
+            Exercitation veniam consequat sunt nostrud amet.
+          </p>
+          <hr />
+        </div>
+      </article>
+
+      <article class="work-item">
+        <img src="asset/image/konten3.png" alt="Typography" />
+        <div class="work-content">
+          <h2>Type Origins</h2>
+          <div class="meta">
+            <span class="year">2025</span>
+            <span class="category">Typography</span>
+          </div>
+          <p class="desc">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. 
+            Exercitation veniam consequat sunt nostrud amet.
+          </p>
+          <hr />
+        </div>
+      </article>
+
+      <article class="work-item">
+        <img src="asset/image/konten4.png" alt="Components" />
+        <div class="work-content">
+          <h2>Components</h2>
+          <div class="meta">
+            <span class="year">2018</span>
+            <span class="category">Components, Design</span>
+          </div>
+          <p class="desc">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. 
+            Exercitation veniam consequat sunt nostrud amet.
+          </p>
+          <hr />
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="social">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" alt="LinkedIn" /></a>
+    </div>
+    <p>Copyright ©2020 All rights reserved</p>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navMenu = document.getElementById('navMenu');
+    menuBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
